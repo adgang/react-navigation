@@ -10,8 +10,8 @@ import {
   ActivityView,
   SafeAreaProviderCompat,
 } from '@react-navigation/elements/internal';
+import { NavigationProvider } from '@react-navigation/core';
 import {
-  NavigationProvider,
   type ParamListBase,
   StackActions,
   type StackNavigationState,
